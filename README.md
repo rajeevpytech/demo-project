@@ -1,1 +1,1 @@
-Static website concepts by PyTech Digital. Published from `public/`.
+Static website concepts by PyTech Digital. Published from `docs/`.
